@@ -25,6 +25,8 @@ d. Requestor would be able to receive notification, whenever the donor accepted 
 
 # Technical Architecture
 Our application provides an interactive way for the users (restuarants/charity) to donate and request for food. Our application has three major modules Authentication, Donor and Requestor module. All the modules will be communicated to the firebase system, through the business component router. Business component router is a swift component which will route the request to the corresponding service and also will add the analytics data in this stage to measure the application success criteria. we have firebase notification components to handle the push notification from Donor to Requestor and vice versa. We have review system where restuarant can view all the reviews related to them. Charity can write a review for particular restaurant and also can view the review posted for that restaurant by the other charity members.
+
+![Architecture Diagram](https://raw.githubusercontent.com/wiki/sarankrish0413/DonateNow/images/Architecture.jpg)
  
 # Third Party services/API Details
 ## Firebase Analytics
